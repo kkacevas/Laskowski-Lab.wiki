@@ -12,7 +12,7 @@ Each person in the lab plays an important role in contributing both to the scien
 ### 2- [Lab Values & Culture](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Lab-Values-and-Culture)
 ### 3- [General Protocol](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-General-Protocol)
 ### 4- [Participation](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Participation)
-### 5- General conduct in shared spaces
+### 5- [General Conduct in Shared Spaces](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-General-Conduct-in-Shared-Spaces)
 ### 6- Time spent in the office/lab
 ### 7- Interactions with Kate
 ### 8- Fish care & experimental space
