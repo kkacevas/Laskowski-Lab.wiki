@@ -14,7 +14,7 @@ your research as if someone is looking over your shoulder and be ready to justif
 * Create a schedule for every experiment. This will be especially useful if multiple people are collecting data and/or the experiment is staggered over time. Even if you are the only one collecting data, make a document showing what data are being collected on what days. This can be done in your lab notebook or in an online format (but always print out the schedule and then paste it in your lab notebook).
 * If behavioral data will be collected in the main fish room or you need to use the molecular room/cryostat, then this needs to be listed on the lab calendar. We will discuss scheduling at the start of each quarter to make sure that everyone has access to the space and limit any conflicts between simultaneous experiments.
 
-##Data handling & analysis:
+## Data handling & analysis:
 * All data **must** be saved on the Laskowski Lab Box. Save it in your folder and use intuitive and clear file naming practices. 
 * The Box is backed up but make sure to save your data somewhere else too –either locally on your own hard drive, or an external hard drive. The more copies the better (ask Kate about how she lost an entire summer’s worth of data if you don’t believe this happens).
 * After your raw data is collected, it’s critical that you keep track of every step from data cleaning to analysis to final results. At a bare minimum you need to keep a copy of the “raw” data in an un-corruptible format (this can be paper data sheets, saved images of stained brains and/or a pdf version of a digital excel file).
