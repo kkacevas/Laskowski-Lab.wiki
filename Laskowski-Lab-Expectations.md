@@ -8,13 +8,13 @@ Welcome to the Laskowski Lab! We are excited to have you as part of the Amazon W
 
 ***
 
-## 1- [Onboarding](https://github.com/kkacevas/Laskowski-Lab/wiki/Onboarding)
-## 2- 
-## 3-
-## 4-
-## 5-
-## 6-
-## 7-
-## 8-
-## 9-
-## 10-
+## 1- [Onboarding](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Onboarding)
+## 2- Lab Values & Culture
+## 3- General Protocol
+## 4- Participation
+## 5- General conduct in shared spaces
+## 6- Time spent in the office/lab
+## 7- Interactions with Kate
+## 8- Fish care & experimental space
+## 9- Data management
+## 10- Departing the Laskowski Lab
