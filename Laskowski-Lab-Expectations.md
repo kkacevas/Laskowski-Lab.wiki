@@ -25,4 +25,19 @@ Whenever someone new joins the lab, there are a number of procedural things that
     * Be trained in appropriate fish procedures by senior lab personnel (this can be Kate, the lab manager, or the graduate student who you are working with). Sign and date the Training Log that is kept in the Animal Care Records binder in the fish room. 
     * Once all this is complete, email Kate to let her know (include your phone number in the email as this is needed to add you to the protocol) and she will file an amendment.
 
+5. **Safety protocols**.
+    * Each person needs to get added to our online safety group (https://ehs.ucop.edu/ask Kate)
+    * Complete UC Laboratory Safety Fundamentals online training (must be updated every 3 years): https://safetyservices.ucdavis.edu/training/laboratory-safety
+    * Receive training from Kate and sign appropriate documentation in safety folder
+       * Departmental EAP
+       * Job Safety Analysis (JSA)
+       * Site-Specific Orientation
+       * Annual Safety training review (CUPA)
+6. **Getting supplies**
+    * Orders are placed through Joe Patrocinio (jjpatrocinio@ucdavis.edu). Email Joe and cc Kate with the supplies you want to order. Kate then knows to respond to Joe to tell him which account should be charged. 
+       * Best to include a web link to the direct product you want
+       * Make sure to check up with Joe about order status if you haven’t heard back in a few days or so
+    * Common supplies can be picked up at the store-room (office supplies, paper towels, etc). Tell Joe/Phong and they can list it on our account
+    * If you buy supplies on your own then know that there is a daily $500 limit. Receipts should be given to Debbie (dadavidson@ucdavis.edu) and she will ensure that you are reimbursed. 
+
 ***
