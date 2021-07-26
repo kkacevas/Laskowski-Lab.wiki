@@ -1,7 +1,7 @@
 
 # Onboarding
 Whenever someone new joins the lab, there are a number of procedural things that need to be done. The new member should work with their direct supervisor (either a grad student, postdoc, tech or Kate) to make sure ALL of these things are completed prior to them spending time in thelab. 
-1. **Read the lab manual**. 
+1. **Read the [lab manual](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations)**. 
 2. **Keys**. Keys can be requested from the main EVE office by emailing Debbie Davidson, cc Kate in this email too(dadavidson@ucdavis.edu). Request keys that will open the outside of Storer, Rooms 2350, 2350A (if you should have access to the fish room) and 2348.
 3. **Lab communication and data storage**. Each person should be added to:
     * The lab Slack (ask Kate to do this)
