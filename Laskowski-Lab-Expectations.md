@@ -9,7 +9,7 @@ Welcome to the Laskowski Lab! We are excited to have you as part of the Amazon W
 ***
 
 ## 1- [Onboarding](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Onboarding)
-## 2- Lab Values & Culture
+## 2- [Lab Values & Culture](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Lab-Values-and-Culture)
 ## 3- General Protocol
 ## 4- Participation
 ## 5- General conduct in shared spaces
