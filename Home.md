@@ -4,3 +4,5 @@ Our research investigates the causes and consequences of behavioral diversity an
 Our goal is to understand how individuals integrate cues from their genes, parents and experiences to build their phenotypes from both ultimate and proximate perspectives.
 
 #### To access the Laskowski Lab Website, [click here](https://laskowskilab.faculty.ucdavis.edu/)
+
+#### To access the Laskowski Lab Expectations [click here](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations)
