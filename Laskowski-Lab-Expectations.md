@@ -9,7 +9,7 @@ Each person in the lab plays an important role in contributing both to the scien
 * Don’t be a jerk
 * Don’t fabricate/fudge/alter data
 ***
-### 1- [Onboarding](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Onboarding)
+### 1- [Onboarding](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-01)-Onboarding)
 ### 2- [Lab Values & Culture](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Lab-Values-and-Culture)
 ### 3- [General Protocol](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-General-Protocol)
 ### 4- [Participation](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Participation)
