@@ -24,4 +24,9 @@ _Purchasing Agent_- contact him if you need to order supplies _(in office tues &
 _IT Personnel_- contact him if you are having technical difficulties (i.e. with your computer, etc.)
 * **Email**: cbs-help@ad3.ucdavis.edu
 
+### Debbie Davidson
+_Accounting/Travel Personnel_- contact her for reimbursements
+* **Email**: dadavidson@ucdavis.edu 
+* **Phone**: (530)-754-7450
+
 
