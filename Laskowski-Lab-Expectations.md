@@ -15,7 +15,7 @@ Each person in the lab plays an important role in contributing both to the scien
 ### 4- [Participation](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations-04:-Participation)
 ### 5- [General Conduct in Shared Spaces](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations-05:-General-Conduct-in-Shared-Spaces)
 ### 6- [Time Spent in the Office/Lab](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations-06:-Time-Spent-in-the-Office-Lab)
-### 7- [Interactions with Kate](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Interactions-with-Kate)
+### 7- [Interactions with Kate](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations-07:-Interactions-with-Kate)
 ### 8- [Fish Care & Experimental Space](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Fish-Care-and-Experimental-Space)
 ### 9- [Data management](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Data-Management)
 ### 10- [Departing the Laskowski Lab](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations:-Departing-the-Laskowski-Lab)
