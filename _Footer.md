@@ -1,1 +1,0 @@
-[**Contact Information**](https://github.com/kkacevas/Laskowski-Lab/wiki/Contact-Information)
