@@ -6,26 +6,26 @@ _PI of the Lab_
 
 
 ### Karen Kacevas
-_Lab Manager/Tech_- contact her if you have any questions regarding schedule for fish duty, need help getting supplies, etc.
+_Lab Manager/Tech_- contact if you have any questions regarding scheduling, need help with experiments/getting supplies, etc.
 * **Email**: kkacevas@ucdavis.edu
 
 ### Brenda Cameron
-_Safety Officer_- contact her if you have a safety question about the lab
+_Safety Officer_- contact if you have a safety question about the lab
 * **Email**: bbcameron@ucdavis.edu
 * **Phone**: (530)-752-2937
 
 
 ### Joe Patraccino
-_Purchasing Agent_- contact him if you need to order supplies _(in office tues & thurs)_
+_Purchasing Agent_- contact if you need to order supplies _(in office tues & thurs)_
 * **Email**: jjpatrocinio@ucdavis.edu
 
 
 ### Edric
-_IT Personnel_- contact him if you are having technical difficulties (i.e. with your computer, etc.)
+_IT Personnel_- contact if you are having technical difficulties (i.e. with your computer, etc.)
 * **Email**: cbs-help@ad3.ucdavis.edu
 
 ### Debbie Davidson
-_Accounting/Travel Personnel_- contact her for reimbursements
+_Accounting/Travel Personnel_- contact for reimbursements
 * **Email**: dadavidson@ucdavis.edu 
 * **Phone**: (530)-754-7450
 
