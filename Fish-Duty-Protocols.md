@@ -1,12 +1,12 @@
-## So it's your turn to take care of our girls? 🐟 Well, here is a to-do list on what needs to be done every day (including weekends):
+## So it's your turn to take care of our girls? 🐟 Well, here is a to-do list on what needs to be done every day (including Sat & Sun):
 
 1. **Feed the fish**-- give them the flake food twice a day. If you are coming in during the weekend, you do NOT need to come in twice each day. You can just feed the girls the flake food one time, and then in ~10 min, feed them again.
 
-2. **Measure the pH in the storage tank and sump tanks of racks 2, 8, and 9**
+2. **Measure the pH in the sump tanks of racks 2, 8, and 9**
     * WHAT YOU NEED:
        * big plastic beaker
        * handheld pH probe (found hanging on wall next to sink in fish room)
-    *   
+    *   For 
 
 3. **Do the daily tasks**-- these tasks are listed on the white binder in the fish room and include the following:
     * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose to run for a few seconds before measuring (into the sump tank of Rack 1).
