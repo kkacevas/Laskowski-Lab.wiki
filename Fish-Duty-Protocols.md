@@ -5,7 +5,7 @@
     * For now (8/25/21), only feed the experimental fish and hospital fish once per day. I will update this page when we can feed them twice a day again.
 
 2. **Do the daily tasks**-- these tasks are listed on the white binder in the fish room and include the following:
-    * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose to run for a few seconds before measuring (into the sump tank of Rack 1).
+    * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose run for a few seconds before measuring (into the sump tank of Rack 1).
     * Record the conductivity of the storage tank
     * Record the temperature of the room (thermostat near the door)
     * Check equipment and note if there are any issues (i.e. pH probes not working, etc.). If there are no issues, then put a checkmark ✔️
