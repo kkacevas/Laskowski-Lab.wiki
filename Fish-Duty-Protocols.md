@@ -4,21 +4,20 @@
     * While feeding the girls, please check on the fishes and see if they are swimming weird, have a white bump on their body, etc. If you see any fish with weird behavior or body conformation, please take them out of their tank and put them in a hospital tank.
     * For now (8/25/21), only feed the experimental fish and hospital fish once per day. I will update this page when we can feed them twice a day again.
 
-2. **Measure the pH in the sump tanks of racks 2, 8, and 9**
+2. **Do the daily tasks**-- these tasks are listed on the white binder in the fish room and include the following:
+    * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose to run for a few seconds before measuring (into the sump tank of Rack 1).
+    * Record the conductivity of the storage tank
+    * Record the temperature of the room (thermostat near the door)
+    * Check equipment and note if there are any issues (i.e. pH probes not working, etc.). If there are no issues, then put a checkmark ✔️
+
+3.  **Measure the pH in the sump tanks of racks 2, 8, and 9**
     * WHAT YOU NEED:
        * big plastic beaker
        * handheld pH probe (found hanging on wall next to sink in fish room)
     * Scoop up some water from the sump tank into the beaker
     * Turn on the pH probe using the power button
     * Once the probe is on, put it in the beaker of water and stir it constantly until you see the blinking symbol on the top of the screen turn into a checkmark
-    * Record the pH on the 
-
-
-3. **Do the daily tasks**-- these tasks are listed on the white binder in the fish room and include the following:
-    * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose to run for a few seconds before measuring (into the sump tank of Rack 1).
-    * Record the conductivity of the storage tank
-    * Record the temperature of the room (thermostat near the door)
-    * Check equipment and note if there are any issues (i.e. pH probes not working, etc.). If there are no issues, then put a checkmark ✔️
+    * Record the pH on the white board (as well as the storage tank pH in the next step).
 
 4. **Do water changes for all the hospital tanks**-- currently, there are 4 hospital tanks (three on Rack 7 and one on Rack 3). These tanks are marked with two lines: one indicating maximum water level (top line) and the other indicating where you need to drain the water until (bottom line). How to water change:
     * WHAT YOU NEED:
