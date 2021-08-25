@@ -19,7 +19,7 @@
     * Once the probe is on, put it in the beaker of water and stir it constantly until you see the blinking symbol on the top of the screen turn into a checkmark
     * Record the pH on the white board (as well as the storage tank pH in the next step).
 
-4. **Do water changes for all the hospital tanks**-- currently, there are 4 hospital tanks (three on Rack 7 and one on Rack 3). These tanks are marked with two lines: one indicating maximum water level (top line) and the other indicating where you need to drain the water until (bottom line). How to water change:
+4. **Do water changes for all the hospital tanks**-- currently, there are 5 hospital tanks (four on Rack 7 and one on Rack 3). These tanks are marked with two lines: one indicating maximum water level (top line) and the other indicating where you need to drain the water until (bottom line). How to water change:
     * WHAT YOU NEED:
        * the orange bucket (labelled FOR HOSPITAL TANK ONLY)
        * the siphon tube in that orange bucket (FOR HOSPITAL TANK ONLY)
