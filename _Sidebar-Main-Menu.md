@@ -4,5 +4,5 @@
 
 [**Laskowski Lab Expectations**](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations)
 
-[**Fish Duty Protocols**}9https://github.com/kkacevas/Laskowski-Lab/wiki/Fish-Duty-Protocols)
+[**Fish Duty Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Fish-Duty-Protocols)
 
