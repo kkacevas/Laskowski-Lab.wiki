@@ -10,7 +10,7 @@ _Lab Manager/Tech_- contact if you have any questions regarding scheduling, need
 * **Email**: kkacevas@ucdavis.edu
 
 ### Brenda Cameron
-_Safety Officer_- contact if you have a safety question about the lab
+_Safety Officer_- contact if you have a safety question/concern about the lab
 * **Email**: bbcameron@ucdavis.edu
 * **Phone**: (530)-752-2937
 
