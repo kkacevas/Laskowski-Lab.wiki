@@ -2,31 +2,31 @@
 
 ### Kate Laskowski
 _PI of the Lab_
-* **Email**: klaskowski@ucdavis.edu 
+* **✉️ Email**: klaskowski@ucdavis.edu  
 
 
 ### Karen Kacevas
 _Lab Manager/Tech_- contact if you have any questions regarding scheduling, need help with experiments/getting supplies, etc.
-* **Email**: kkacevas@ucdavis.edu
+* **✉️ Email**: kkacevas@ucdavis.edu
 
 ### Brenda Cameron
 _Safety Officer_- contact if you have a safety question/concern about the lab
-* **Email**: bbcameron@ucdavis.edu
-* **Phone**: (530)-752-2937
+* **✉️ Email**: bbcameron@ucdavis.edu
+* **📞Phone**: (530)-752-2937
 
 
 ### Joe Patraccino
 _Purchasing Agent_- contact if you need to order supplies _(in office tues & thurs)_
-* **Email**: jjpatrocinio@ucdavis.edu
+* **✉️ Email**: jjpatrocinio@ucdavis.edu
 
 
 ### Edric
 _IT Personnel_- contact if you are having technical difficulties (i.e. with your computer, etc.)
-* **Email**: cbs-help@ad3.ucdavis.edu
+* **✉️ Email**: cbs-help@ad3.ucdavis.edu
 
 ### Debbie Davidson
 _Accounting/Travel Personnel_- contact for reimbursements
-* **Email**: dadavidson@ucdavis.edu 
-* **Phone**: (530)-754-7450
+* **✉️ Email**: dadavidson@ucdavis.edu 
+* **📞Phone**: (530)-754-7450
 
 
