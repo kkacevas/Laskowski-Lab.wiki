@@ -12,7 +12,7 @@ _Lab Manager/Tech_- contact if you have any questions regarding scheduling, need
 ### Brenda Cameron
 _Safety Officer_- contact if you have a safety question/concern about the lab
 * **✉️ Email**: bbcameron@ucdavis.edu
-* **📞Phone**: (530)-752-2937
+* **📞 Phone**: (530)-752-2937
 
 
 ### Joe Patraccino
@@ -27,6 +27,6 @@ _IT Personnel_- contact if you are having technical difficulties (i.e. with your
 ### Debbie Davidson
 _Accounting/Travel Personnel_- contact for reimbursements
 * **✉️ Email**: dadavidson@ucdavis.edu 
-* **📞Phone**: (530)-754-7450
+* **📞 Phone**: (530)-754-7450
 
 
