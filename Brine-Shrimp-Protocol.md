@@ -1,7 +1,8 @@
-# Brine Shrimp Protocol:
+# 🦐 Brine Shrimp Protocol 🦐 
 
-## Starting a new batch of brine shrimp eggs~
-This should be done **EVERY DAY** (including weekends)
+
+## A) Starting a new batch of brine shrimp eggs~
+_This should be done **EVERY DAY** (including weekends)_
 
 1. Clean the hatchery using hot water and a paper towel (to scrub off any remaining brine shrimp/eggs from the inside). It is okay to dump the brine shrimp water down the drain. Make sure to remove the 2L bottle from the hatchery stand and clean the inside of the hatchery as well. **THIS IS VERY IMPORTANT** since we don't want brine shrimp gunk to build-up and clog the hatchery.
 
