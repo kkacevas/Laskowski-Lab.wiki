@@ -2,7 +2,7 @@
 
 1. **Feed the fish**-- give them the flake food twice a day and brine shrimp once a day (**🦐 for brine shrimp protocols**, [**click here**](https://github.com/kkacevas/Laskowski-Lab/wiki/Brine-Shrimp-Protocol)🦐 ). If you are coming in during the weekend, you do NOT need to come in twice each day. You can just feed the girls the flake food one time, and then in ~10 min, feed them again.
     * While feeding the girls, please check on the fishes and see if they are swimming weird, have a white bump on their body, etc. If you see any fish with weird behavior or body conformation, please take them out of their tank and put them in a hospital tank.
-    * For now (8/25/21), only feed the experimental fish and hospital fish once per day. I will update this page when we can feed them twice a day again.
+    * Make sure to set up the brine shrimp hatchery after you feed the fish so that it is ready for the next day.
 
 2. **Do the daily tasks**-- these tasks are listed on the white binder in the fish room and include the following:
     * Measure the storage tank pH manually (using the handheld pH probe & a beaker to put the water in). **NOTE:** make sure to let the water in the storage tank hose run for a few seconds before measuring (into the sump tank of Rack 1).
