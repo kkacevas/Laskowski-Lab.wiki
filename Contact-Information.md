@@ -15,9 +15,14 @@ _Safety Officer_- contact if you have a safety question/concern about the lab
 * **📞 Phone**: (530)-752-2937
 
 
-### Joe Patraccino
-_Purchasing Agent_- contact if you need to order supplies
+### Joe Patrocinio
+_Purchasing Agent_- contact if you need to order supplies/help installing something in the lab
 * **✉️ Email**: jjpatrocinio@ucdavis.edu
+
+
+### Phong Mai
+_Purchasing Agent_- contact if you need to order supplies
+* **✉️ Email**: ptmai@ucdavis.edu 
 
 
 ### Edric
