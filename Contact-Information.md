@@ -25,7 +25,7 @@ _Purchasing Agent_- contact if you need to order supplies
 * **✉️ Email**: ptmai@ucdavis.edu 
 
 
-### Edric
+### Edric Tom
 _IT Personnel_- contact if you are having technical difficulties (i.e. with your computer, etc.)
 * **✉️ Email**: cbs-help@ad3.ucdavis.edu
 
