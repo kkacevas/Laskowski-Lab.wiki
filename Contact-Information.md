@@ -16,7 +16,7 @@ _Safety Officer_- contact if you have a safety question/concern about the lab
 
 
 ### Joe Patraccino
-_Purchasing Agent_- contact if you need to order supplies _(in office tues & thurs)_
+_Purchasing Agent_- contact if you need to order supplies
 * **✉️ Email**: jjpatrocinio@ucdavis.edu
 
 
