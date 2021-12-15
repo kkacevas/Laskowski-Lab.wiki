@@ -1,6 +1,6 @@
-## So it's your turn to take care of our girls? 🐟 Well, here is a to-do list on what needs to be done every day (including Sat & Sun):
+## So it's your turn to take care of our girls? Well, here is a to-do list on what needs to be done every day (including Sat & Sun):
 
-1. **Feed the fish**-- give them the flake food twice a day and brine shrimp once a day (**🦐 for brine shrimp protocols**, [**click here**](https://github.com/kkacevas/Laskowski-Lab/wiki/Brine-Shrimp-Protocol)🦐 ). If you are coming in during the weekend, you do NOT need to come in twice each day. You can just feed the girls the flake food one time, and then in ~10 min, feed them again.
+1. **Feed the fish**-- give them the flake food twice a day and brine shrimp once a day (**for brine shrimp protocols**, [**click here**](https://github.com/kkacevas/Laskowski-Lab/wiki/Brine-Shrimp-Protocol) 🦐 ). If you are coming in during the weekend, you do NOT need to come in twice each day. You can just feed the girls the flake food one time, and then in ~10 min, feed them again.
     * While feeding the girls, please check on the fishes and see if they are swimming weird, have a white bump on their body, etc. If you see any fish with weird behavior or body conformation, please take them out of their tank and put them in a hospital tank.
     * Make sure to set up the brine shrimp hatchery after you feed the fish so that it is ready for the next day.
 
@@ -33,4 +33,4 @@
     * Fill the bucket with storage tank water and bring back to hospital tank you just emptied. 
     * Grab a big beaker to use as a scooper of water and transfer the water from the bucket into the tank. Fill until you reach the maximum line on the tank (top line).
 
-### _IF YOU HAVE ANY QUESTIONS DURING YOUR FISH DUTY, PLEASE FEEL FREE TO CONTACT KAREN (916)220-6766_ 😊 _THANKS FOR TAKING CARE OF OUR GIRLS!_ 🐟
+### _IF YOU HAVE ANY QUESTIONS DURING YOUR FISH DUTY, PLEASE FEEL FREE TO CONTACT KAREN (916)220-6766. THANKS FOR TAKING CARE OF OUR GIRLS!_ 
