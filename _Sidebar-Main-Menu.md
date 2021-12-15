@@ -4,7 +4,8 @@
 
 [**Laskowski Lab Expectations**](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations)
 
+[**Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Protocols)
+
 [**Weekend Fish Duty Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Weekend-Fish-Duty-Protocols)
 
-[**Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Protocols)
 
