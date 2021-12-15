@@ -1,4 +1,4 @@
-# 🦐 Brine Shrimp Protocol 🦐 
+# Brine Shrimp Protocol 
 
 
 ## A) Starting a new batch of brine shrimp eggs~
