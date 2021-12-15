@@ -1,4 +1,4 @@
-# Fish room Protocols:
+# Fish Room Protocols:
 
 * [**Weekend Fish Duty Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Weekend-Fish-Duty-Protocols)
 
