@@ -12,6 +12,9 @@ NOTE: _We do not want to put all the sick fish in one tank if they have differen
 ***
 
 ### Stress coat
-Stress coat is a water conditioner that removes chlorine & heavy metals from tap water and also has Aloe Vera that helps reduce fish stress/heal damaged tissue and wounds. It is something that helps our sick fish get better!
 
-Stress coat should be applied to all our hospital tanks once every week (look at directions of specific stress coat container to see how much to put in the water).
+Stress coat is a water conditioner that removes chlorine & heavy metals from tap water and also has Aloe Vera that helps reduce fish stress & heal damaged tissue. It is something that helps our sick fish get better!
+
+![](https://apifishcare.com/images/products-us/stress-coat/api-stress-coat-16.png)
+
+Stress coat should be applied to all our hospital tanks once every week (look at directions of specific stress coat container to see how much to put in the water). Here is a good brand of stress coat to buy if needed: [**API Stress Coat**](https://apifishcare.com/product/stress-coat)
