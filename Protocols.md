@@ -8,4 +8,4 @@
 
 * [**How to Fill Dosing Chambers**](https://github.com/kkacevas/Laskowski-Lab/wiki/How-to-Fill-Dosing-Chambers)
 
-* **How to Clean a Fish Tank**
+* [**How to Clean a Fish Tank**](https://github.com/kkacevas/Laskowski-Lab/wiki/How-to-Clean-a-Fish-Tank)
