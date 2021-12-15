@@ -1,5 +1,7 @@
 ***NOTE: Both dosing chambers should be filled up to top (~ 55 gal) once it gets at or below 15 gal***
 
+![](https://lh3.googleusercontent.com/proxy/VzxHaCaBKrNHsFqq9l5fOB-KGAC_LCwJ0b7eXQWx8bpktNtvOI-Jt7Tq-9-9dru21pQnw4_OfOXdcjQ6fsZvceOqe35lrVCC1B9eaLI0)
+
 # What you need:
 * **Blue measuring cup** (that has 0.5lb measurement on it)
 * **Salt** (conductivity) or **baking soda** (pH)
