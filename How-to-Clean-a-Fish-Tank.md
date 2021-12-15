@@ -1,5 +1,7 @@
 A dirty fish tank can be one that used to be a hospital tank or that was used for an experiment, etc. Make sure all fish are out of tank before starting cleaning process!
+
 ![](https://images.fishtanks.biz/l-m/aqua-culture-empty-aquarium-fish.jpg)
+
 # What you Need:
 * **12:1 bleach solution** (12 water: 1 bleach)
 * **dirty fish tank**
