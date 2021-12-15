@@ -13,3 +13,5 @@ Our goal is to understand how individuals integrate cues from their genes, paren
 #### To access the Laskowski Lab Expectations, [click here](https://github.com/kkacevas/Laskowski-Lab/wiki/Laskowski-Lab-Expectations)
 
 #### To access the Fish Duty Protocols, [click here](https://github.com/kkacevas/Laskowski-Lab/wiki/Fish-Duty-Protocols)
+
+#### To access all the Laskowski Lab Protocols, [click here](https://github.com/kkacevas/Laskowski-Lab/wiki/Protocols)
