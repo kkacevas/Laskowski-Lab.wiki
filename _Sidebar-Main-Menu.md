@@ -6,3 +6,5 @@
 
 [**Fish Duty Protocols**](https://github.com/kkacevas/Laskowski-Lab/wiki/Fish-Duty-Protocols)
 
+[**How To Make a New Hospital Tank**](https://github.com/kkacevas/Laskowski-Lab/wiki/How-to-Make-a-New-Hospital-Tank)
+
